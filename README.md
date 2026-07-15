@@ -43,25 +43,6 @@
 
 <br>
 
----
-
-### 💼 Experiência Profissional
-
-**Estagiário em Desenvolvimento de Software** @ Polícia Científica do Paraná *(Início de 2026 - Atual)*
-- Atuação direta na modernização de sistemas internos complexos (SCDA), refatorando lógicas legadas e transicionando dados em texto para tabelas estruturadas utilizando Python e ASP.NET Core.
-- Implementação e teste de endpoints de APIs REST focando em controle de acessos e mitigação de vulnerabilidades.
-- Criação de ambientes controlados com Docker, WSL (Ubuntu) e Linux (Mint/Kali), atuando no diagnóstico de falhas de conectividade e segurança de chaves SSH.
-
-**Membro da Equipe de Conteúdo e Segurança (VESPAS)** @ UTFPR *(2025 - Atual)*
-- Simulações e auditoria prática participando constantemente de competições de Capture The Flag.
-- Avaliação de riscos, pesquisa sobre vulnerabilidades digitais e exploração de infraestruturas de rede e criptografia.
-
-**Desenvolvedor Web FullStack Freelancer** @ Plataforma Educacional *(2025 - Atual)*
-- Desenvolvimento completo utilizando PHP e MySQL em arquitetura MVC para garantir integridade e segregação de funções.
-- Modelagem de banco de dados para controle rigoroso de permissões de usuários e estudantes.
-
----
-
 ### 🎓 Formação Acadêmica
 **Bacharelado em Sistemas de Informação** | Universidade Tecnológica Federal do Paraná (UTFPR) *(Previsão: 2028.1)*
 - **Disciplinas de Destaque:** Arquitetura de Bancos de Dados, Projeto e Análise de Algoritmos, Organização de Sistemas Operacionais, Programação Orientada a Objetos e Lógica de Programação.
