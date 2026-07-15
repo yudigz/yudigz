@@ -5,15 +5,6 @@
   Estudante de Sistemas de Informação na UTFPR, com sólida base técnica em <b>Desenvolvimento Back-End, Bancos de Dados e Segurança da Informação</b>. Possuo experiência prática com APIs REST, refatoração de sistemas complexos, automação de processos e identificação de vulnerabilidades corporativas. Entusiasta de plataformas como HackTheBox e TryHackMe, participo ativamente de CTFs (Capture The Flag) para aprimorar minhas habilidades defensivas e ofensivas.
 </p>
 
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yudigz&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yudigz&layout=compact&langs_count=7&theme=dracula" width="48%" />
-</div>
-
-<br>
-
 <h3 align="center">🛠️ Tecnologias e Ferramentas</h3>
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python" />
